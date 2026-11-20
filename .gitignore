@@ -1,0 +1,6 @@
+# Device credentials
+secrets.h
+
+# Arduino / PlatformIO build output
+build/
+.pio/

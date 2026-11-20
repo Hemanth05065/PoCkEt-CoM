@@ -11,12 +11,9 @@
 #include <Wire.h>
 
 // --- USER CONFIGURATION ---
-#define WIFI_SSID "Hemanth"         
-#define WIFI_PASSWORD "qwertyuiopasd" 
-
-// Your Firebase Config
-#define API_KEY "AIzaSyBvdX4yJnZ5DpR_7VxbRDy39waVpkMtqcY"
-#define DATABASE_URL "pocketcomm-f2b40-default-rtdb.asia-southeast1.firebasedatabase.app" 
+// Wi-Fi and Firebase credentials live in secrets.h (git-ignored).
+// Copy secrets.example.h to secrets.h and fill in your own values.
+#include "secrets.h"
 
 // --- PIN DEFINITIONS ---
 
